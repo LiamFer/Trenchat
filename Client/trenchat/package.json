@@ -16,7 +16,7 @@
     "@stomp/stompjs": "^7.1.1",
     "antd": "^5.27.0",
     "antd-img-crop": "^4.25.0",
-    "axios": "^1.11.0",
+    "axios": "^1.15.0",
     "gsap": "^3.13.0",
     "lodash": "^4.17.21",
     "lodash.debounce": "^4.0.8",
